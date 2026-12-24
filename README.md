@@ -2,4 +2,6 @@
 
 https://xslimerx03.github.io/
 
-Sitio estático, sin librerías. Los textos están en `index.html`, en el bloque `CONTENIDO`, y las fotos en `img/`.
+Una consola portátil con mi experiencia, tres juegos y un nivel secreto. Sitio estático, sin servidor.
+
+Para cambiar textos: en `index.html`, busca `TEXTOS: edita aquí`. Cada texto va en español y en inglés. Las fotos están en `img/`.
